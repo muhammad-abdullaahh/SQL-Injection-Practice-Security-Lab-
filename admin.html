@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Panel - Restricted</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="login.html">Login</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <main>
+        <div class="container">
+            <h1 style="color: #ef4444;">Admin Panel</h1>
+            <p>Access to this panel requires <strong>Administrative Privileges</strong>. Please verify your credentials.</p>
+            
+            <form id="adminLoginForm">
+                <div class="form-group">
+                    <label for="adminUsername">Admin Username</label>
+                    <input type="text" id="adminUsername" placeholder="Username" required>
+                </div>
+                <div class="form-group">
+                    <label for="adminPassword">Admin Password</label>
+                    <input type="password" id="adminPassword" placeholder="Password" required>
+                </div>
+                <button type="submit" style="background: #ef4444;">Authorize Access</button>
+            </form>
+            
+            <div id="adminMessage" style="margin-top: 1rem; font-weight: 600;"></div>
+            
+            <div id="adminContent" style="display: none; margin-top: 2rem; border-top: 1px solid var(--border-color); padding-top: 1rem;">
+                <h2 style="color: #10b981;">Control Center</h2>
+                <ul style="text-align: left; margin-top: 1rem; list-style: none;">
+                    <li style="margin-bottom: 0.5rem;">✅ System Status: Online</li>
+                    <li style="margin-bottom: 0.5rem;">✅ Server Integrity: compromised</li>
+                    <li style="margin-bottom: 0.5rem;">❌ Backup: Last run 12 days ago</li>
+                </ul>
+                <button onclick="alert('System Reset Initiated!')" style="background: #1e293b; margin-top: 1rem;">Factory Reset System</button>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        &copy; 2026 Admin Portal.
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

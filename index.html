@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - Simple Web App</title>
+    <meta name="description" content="A simple and clean web application demonstration.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <a href="index.html" class="active">Home</a>
+        <a href="login.html">Login</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <main>
+        <div class="container">
+            <h1>Secure Web Application</h1>
+            <p>This application has been <strong>patched</strong> against SQL Injection. It now uses <strong>Parameterized Queries</strong> to handle user input safely. Try the old bypasses (like <code>' OR 1=1</code>) to see that they no longer work!</p>
+            <div style="display: flex; flex-direction: column; gap: 1rem;">
+                <button onclick="location.href='login.html'">Get Started</button>
+                <button onclick="location.href='contact.html'" style="background: transparent; color: var(--primary-color); border: 1px solid var(--primary-color);">Contact Us</button>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        &copy; 2026 Simple Web App. All rights reserved.
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

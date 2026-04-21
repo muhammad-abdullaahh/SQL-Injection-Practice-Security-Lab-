@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Database Dashboard - Leaked Data</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .data-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 2rem;
+            text-align: left;
+            background: white;
+            border-radius: 0.5rem;
+            overflow: hidden;
+        }
+        .data-table th, .data-table td {
+            padding: 1rem;
+            border-bottom: 1px solid var(--border-color);
+        }
+        .data-table th {
+            background: #f1f5f9;
+            font-weight: 600;
+            color: var(--text-main);
+        }
+        .warning-banner {
+            background: #fee2e2;
+            color: #b91c1c;
+            padding: 1rem;
+            border-radius: 0.5rem;
+            margin-bottom: 2rem;
+            border: 1px solid #fecaca;
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="login.html">Login</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <main style="max-width: 900px; margin: 0 auto; width: 100%;">
+        <div class="container" style="max-width: 100%;">
+            <div class="warning-banner">
+                ⚠️ SECURITY BREACH: Unauthorized Database Access Detected
+            </div>
+            <h1>User Database Records</h1>
+            <p>The following data was retrieved due to an insecure SQL query execution.</p>
+            
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Username</th>
+                        <th>Password</th>
+                        <th>Credit Card</th>
+                        <th>Role</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>admin</td>
+                        <td>1234</td>
+                        <td>**** **** **** 4455</td>
+                        <td>SuperAdmin</td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>john_doe</td>
+                        <td>p@ssword123</td>
+                        <td>**** **** **** 1122</td>
+                        <td>User</td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td>jane_secure</td>
+                        <td>!QAZ2wsx</td>
+                        <td>**** **** **** 9988</td>
+                        <td>User</td>
+                    </tr>
+                    <tr>
+                        <td>4</td>
+                        <td>guest_user</td>
+                        <td>guest</td>
+                        <td>**** **** **** 0000</td>
+                        <td>Guest</td>
+                    </tr>
+                </tbody>
+            </table>
+            
+            <div style="display: flex; gap: 1rem; justify-content: center; margin-top: 2rem;">
+                <button onclick="location.href='login.html'" style="background: var(--text-muted);">Logout</button>
+                <button onclick="location.href='admin.html'" style="background: #ef4444;">Go to Admin Panel</button>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        &copy; 2026 SQL Injection Practice Lab.
+    </footer>
+
+</body>
+</html>
